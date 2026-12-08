@@ -3,9 +3,9 @@
   "channel": "live",
   "name": "HeroCraft 0.9.80",
   "herocraftVersion": "0.9.80",
-  "published": "2026-12-07T17:33:45Z",
+  "published": "2026-12-08T05:14:32Z",
   "source": {
-    "commit": "4e9ee889695660bbf7de517cdde8972fee4cc65c",
+    "commit": "4afff6b4397520c98547d465c6c3137e256be013",
     "jarsFrom": "470b1e41710739d2c8f443132b56c7b6128beb1b",
     "snapshot": "2026-12-07T17:15:06Z"
   },
