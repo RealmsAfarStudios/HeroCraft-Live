@@ -3,9 +3,9 @@
   "channel": "test",
   "name": "HeroCraft 0.9.81",
   "herocraftVersion": "0.9.81",
-  "published": "2026-12-07T21:13:32Z",
+  "published": "2026-12-08T05:13:16Z",
   "source": {
-    "commit": "4e6e95e68438b1d97cccab57cdbf5ca4a6fcc9b7",
+    "commit": "7ad9c45a655dc1cf79455ae507715da8daab951f",
     "jarsFrom": "2249610b99743d77ae6da97f62c3d0a0848babd2",
     "snapshot": "2026-12-07T20:56:04Z"
   },
