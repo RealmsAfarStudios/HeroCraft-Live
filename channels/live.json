@@ -3,10 +3,10 @@
   "channel": "live",
   "name": "HeroCraft 0.9.87",
   "herocraftVersion": "0.9.87",
-  "published": "2026-12-08T17:57:58Z",
+  "published": "2026-12-09T03:46:08Z",
   "source": {
-    "commit": "2761876805865f16b62c668bc699e05c2e3cb28e",
-    "jarsFrom": "9c5a6e890bd780b1c8ba82b119b5f16c67616d30",
+    "commit": "2dd21d2f34e36ac7d73c1bb7dd218ad226f39c7c",
+    "jarsFrom": "019644d2b6c80e4eededd36bfbe17976489daaf8",
     "snapshot": "2026-12-08T17:29:08Z"
   },
   "minecraft": "1.20.1",
@@ -627,14 +627,14 @@
     {
       "id": "herocraft_wildlife",
       "name": "herocraft_wildlife",
-      "file": "herocraft_wildlife-0.23.1.jar",
+      "file": "herocraft_wildlife-0.23.2.jar",
       "side": "both",
       "source": "herocraft",
-      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-ddcf5ff23fdb5354361d40786d201d23019bf56a3175a2e574d313d00eb46606",
+      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-c7aeda424467565bbca89b3fe71de55e51aa7590149dedae1cd73651f1827133",
       "hashes": {
-        "sha256": "ddcf5ff23fdb5354361d40786d201d23019bf56a3175a2e574d313d00eb46606"
+        "sha256": "c7aeda424467565bbca89b3fe71de55e51aa7590149dedae1cd73651f1827133"
       },
-      "size": 3504058
+      "size": 3504155
     },
     {
       "id": "herocraft_works",
