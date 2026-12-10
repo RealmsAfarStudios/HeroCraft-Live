@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "test",
-  "name": "HeroCraft 0.9.90",
-  "herocraftVersion": "0.9.90",
-  "published": "2026-12-10T03:11:03Z",
+  "name": "HeroCraft 0.9.91",
+  "herocraftVersion": "0.9.91",
+  "published": "2026-12-10T09:13:21Z",
   "source": {
-    "commit": "41d26280fa27e0f987447c467c848ca0059c5fb0",
-    "jarsFrom": "19a2f975fd2fbbdbfb8b5d8943ebfb020fbad645",
-    "snapshot": "2026-12-10T02:48:54Z"
+    "commit": "f85005d2f794e25748aba6e17a991e3f3e164cc3",
+    "jarsFrom": "969d50393bc98d3ce908938ca440c13664766af9",
+    "snapshot": "2026-12-10T08:55:33Z"
   },
   "minecraft": "1.20.1",
   "forge": "47.4.0",
@@ -207,14 +207,14 @@
     {
       "id": "herocraft_arms",
       "name": "herocraft_arms",
-      "file": "herocraft_arms-0.15.4.jar",
+      "file": "herocraft_arms-0.15.6.jar",
       "side": "both",
       "source": "herocraft",
-      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-dd49281045532aa240a2525d99204def7a4977eb22bc1c52571346ae0d5eb602",
+      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-4c8985f9621e85cd441801b30121a1f53bdbee19466ae2aa6d61597d55596bc2",
       "hashes": {
-        "sha256": "dd49281045532aa240a2525d99204def7a4977eb22bc1c52571346ae0d5eb602"
+        "sha256": "4c8985f9621e85cd441801b30121a1f53bdbee19466ae2aa6d61597d55596bc2"
       },
-      "size": 4352951
+      "size": 4452193
     },
     {
       "id": "herocraft_camera",
@@ -243,26 +243,26 @@
     {
       "id": "herocraft_chat",
       "name": "herocraft_chat",
-      "file": "herocraft_chat-0.13.1.jar",
+      "file": "herocraft_chat-0.14.0.jar",
       "side": "both",
       "source": "herocraft",
-      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-341a1182ea04e89ac8a77797714fed16bbdc577d8a58fac5e52ac1ff6e84d4eb",
+      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-56c80df6f2109afe8ee92db767cdecd7a32d4688a75b6fb63fa1e526ea9e950f",
       "hashes": {
-        "sha256": "341a1182ea04e89ac8a77797714fed16bbdc577d8a58fac5e52ac1ff6e84d4eb"
+        "sha256": "56c80df6f2109afe8ee92db767cdecd7a32d4688a75b6fb63fa1e526ea9e950f"
       },
-      "size": 410877
+      "size": 416307
     },
     {
       "id": "herocraft_coin",
       "name": "herocraft_coin",
-      "file": "herocraft_coin-0.16.1.jar",
+      "file": "herocraft_coin-0.16.3.jar",
       "side": "both",
       "source": "herocraft",
-      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-cda8b89f3c22bd93e15fd5f866da79f4b4d376a4c55e67d799f5c29f368e6387",
+      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-41160525e9c7800e7388379cb486fddfa4facfe0c8d054049c752b72b6d1cf06",
       "hashes": {
-        "sha256": "cda8b89f3c22bd93e15fd5f866da79f4b4d376a4c55e67d799f5c29f368e6387"
+        "sha256": "41160525e9c7800e7388379cb486fddfa4facfe0c8d054049c752b72b6d1cf06"
       },
-      "size": 524032
+      "size": 532353
     },
     {
       "id": "herocraft_combat",
@@ -435,26 +435,26 @@
     {
       "id": "herocraft_menu",
       "name": "herocraft_menu",
-      "file": "herocraft_menu-0.9.90.jar",
+      "file": "herocraft_menu-0.9.91.jar",
       "side": "client",
       "source": "herocraft",
-      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-d462b3aa3967d0f48825627bc828caf4289057096de0aae3779d5060be8e2704",
+      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-9959257a6c95a5f7f5b7d8fc0b3d8438a03cf6c0a52ef0728d6aff6e790d033b",
       "hashes": {
-        "sha256": "d462b3aa3967d0f48825627bc828caf4289057096de0aae3779d5060be8e2704"
+        "sha256": "9959257a6c95a5f7f5b7d8fc0b3d8438a03cf6c0a52ef0728d6aff6e790d033b"
       },
-      "size": 23072890
+      "size": 23073141
     },
     {
       "id": "herocraft_mining",
       "name": "herocraft_mining",
-      "file": "herocraft_mining-0.35.0.jar",
+      "file": "herocraft_mining-0.36.0.jar",
       "side": "both",
       "source": "herocraft",
-      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-0e19d4751a74ebc32e9a02de6d7207274a7a6291d3cd9618e1b993a60ac0436a",
+      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-6de809a2f0996a36c3539113e846e5194fa361293ea002395c14312902c935d3",
       "hashes": {
-        "sha256": "0e19d4751a74ebc32e9a02de6d7207274a7a6291d3cd9618e1b993a60ac0436a"
+        "sha256": "6de809a2f0996a36c3539113e846e5194fa361293ea002395c14312902c935d3"
       },
-      "size": 2052569
+      "size": 2067119
     },
     {
       "id": "herocraft_motion",
@@ -507,14 +507,14 @@
     {
       "id": "herocraft_professions",
       "name": "herocraft_professions",
-      "file": "herocraft_professions-0.30.1.jar",
+      "file": "herocraft_professions-0.30.4.jar",
       "side": "both",
       "source": "herocraft",
-      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-9c8ad232e03747703554f3cd2aa128d5d9d5fb6b4ad492dbf9a99df6413bf7ac",
+      "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-8f5e90f476f58208b5bdff350c0bdedd1f8b8bf462677aadb9c7511d3ec9197e",
       "hashes": {
-        "sha256": "9c8ad232e03747703554f3cd2aa128d5d9d5fb6b4ad492dbf9a99df6413bf7ac"
+        "sha256": "8f5e90f476f58208b5bdff350c0bdedd1f8b8bf462677aadb9c7511d3ec9197e"
       },
-      "size": 7997356
+      "size": 8005670
     },
     {
       "id": "herocraft_recovery",
@@ -1136,10 +1136,10 @@
     }
   ],
   "changelog": {
-    "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-2941f2350d1c639cb97fd431d0d81f4b54c7b7fd304f2036d26adb61880ca6e2",
-    "sha256": "2941f2350d1c639cb97fd431d0d81f4b54c7b7fd304f2036d26adb61880ca6e2",
-    "size": 67693,
-    "title": "HeroCraft 0.9.90"
+    "url": "https://github.com/RealmsAfarStudios/HeroCraft-Live/releases/download/blobs/sha256-d79c01ebcb841e89359e034064f3f13c2a4bdf8de193f0482344d94daa290f1c",
+    "sha256": "d79c01ebcb841e89359e034064f3f13c2a4bdf8de193f0482344d94daa290f1c",
+    "size": 68502,
+    "title": "HeroCraft 0.9.91"
   },
   "managedDirs": [
     "mods",
